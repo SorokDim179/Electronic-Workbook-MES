@@ -1,0 +1,13 @@
+{
+  "WORKS_FOLDER": "Физика 8Б/2026-11-28/Разобранные работы",
+  "PORTAL_URL": "https://school.mos.ru",
+  "STUDENT_LIST_FILE": null,
+  "STUDENT_COLUMN_NAME": "Обучающийся",
+  "BROWSER_PROFILE_FOLDER": "AutoTestBlank\\PortalChromeProfile",
+  "BROWSER_EXECUTABLE_PATH": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+  "BROWSER_REMOTE_DEBUGGING_PORT": 9222,
+  "ATTACH_BUTTON_TEXT": "Прикрепить",
+  "CHOOSE_FILE_BUTTON_TEXT": "Выбрать файл",
+  "UPLOAD_PROGRESS_FILE": ".upload_progress.json",
+  "PDF_RENDER_DPI": 200
+}

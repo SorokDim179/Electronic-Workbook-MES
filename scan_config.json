@@ -1,0 +1,13 @@
+{
+  "WORKS_FOLDER": "Физика 8Б/2026-11-28",
+  "SOURCE_PDF": null,
+  "STUDENT_LIST_FILE": null,
+  "STUDENT_COLUMN_NAME": "Обучающийся",
+  "OUTPUT_FOLDER": "Разобранные работы",
+  "QR_RENDER_DPI": 200,
+  "QR_RETRY_DPI": 300,
+  "QR_AREA_LEFT": 0.78,
+  "QR_AREA_TOP": 0.01,
+  "QR_AREA_RIGHT": 0.99,
+  "QR_AREA_BOTTOM": 0.16
+}
